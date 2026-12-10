@@ -1,0 +1,9 @@
+Mes libellés :
+Deplacement : avancer d'un seul saut au moment choisi.
+Rotation : tourner par petits sauts, en laissant le manche au repos entre deux.
+Vignettage : reduire legerement le contour visible quand le monde bouge.
+Vitesse : choisir une vitesse de marche lente, normale ou rapide.
+Le lecteur :
+Une personne qui n'a jamais porte de casque a compris que le premier choix concerne les sauts, que le second evite des tours continus, que le vignettage cache les cotes de l'image et que la vitesse change le rythme. Elle a demande si la teleportation peut etre uncomfortable, ce que j'ai explique avec des mots simples.
+Pourquoi avant :
+Ce menu doit etre visible avant l'entree dans la salle, car attendre d'avoir un malaise pour chercher un ajustement oblige deja une personne sensible a rester exposee. Les protections prudentes sont choisies avant toute contradiction sensorielle.

@@ -1,0 +1,9 @@
+Le moment d'arret :
+L'arret devait avoir lieu a 150 secondes, des que le premier signe de silence est observe.
+La cause probable :
+Le silence arrive pendant une vitesse constante FAIBLE, mais le conflit s'est accumule avant : 15 secondes d'acceleration forte entre 60 et 75 secondes puis 35 secondes de rotation tres forte entre 75 et 110 secondes, soit 50 secondes au total.
+Les trois questions :
+1. A quel moment precis avez-vous ressenti le malaise pour la premiere fois ?
+2. Quel mouvement voyiez-vous juste avant ce moment ?
+3. Vous sentiez-vous mieux ou moins bien que lorsque l'essai a commence ?
+La premiere question donne la reponse exploitable, car elle relie directement le malaise a un mouvement precis et permet de rechercher sa cause dans le journal.

@@ -1,0 +1,6 @@
+Les classements :
+Awa prefere continu, Bello prefere sauts et Chen prefere sauts. Les trois classements ne sont donc pas identiques ; ces trois personnes ne prouvent pas une regle generale, mais elles montrent deja que les preferences divergent.
+Le compromis :
+Melange arrive toujours en seconde position, avec une moyenne generale de 6,3. Elle offre un compromis pour chaque personne sans etre pleinement preferable a aucun classement, alors qu'aucune configuration n'est premiere partout.
+L'ordre des essais :
+Les rangs de passage donnent 8,3 au premier rang, 6,3 au deuxieme et 4,0 au troisieme. Les derniers essais ont donc obtenu les notes les plus faibles. Pour limiter le handicap de fatigue, il faut faire varier l'ordre des configurations entre les personnes et alterner les essais a partir d'une personne a l'autre.
