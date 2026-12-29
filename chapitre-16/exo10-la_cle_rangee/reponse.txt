@@ -1,0 +1,7 @@
+Date de création : 29 decembre 2026, a 15 h 45 min 10 s (heure WAT, UTC+1), lue dans keytool -list -v. Le certificat est valable jusqu'au 16 mai 2054 (10000 jours). Alias : masalle. Cle RSA de 2048 bits, signee en SHA384withRSA, fichier au format PKCS12.
+
+Empreinte : SHA-256 ED:23:85:C4:DB:8F:6E:37:FC:8A:93:CB:D6:E0:7E:77:CA:70:45:0A:5E:06:79:48:1F:12:78:5E:9E:81:9E:1B. L'empreinte SHA-1 est A1:91:06:30:B6:2C:88:A5:58:38:D0:1D:AE:E6:F8:22:08:D5:22:19. C'est cette empreinte qui permet de verifier, plus tard, qu'une copie retrouvee est bien la meme cle.
+
+Les trois copies : 1. sur ma machine de travail, dans D:\cours_niveau_4\cles\ma-cle.jks, hors du depot de code (le depot est D:\cours_niveau_4\AR_et_VR\ani-4087, et aucune copie n'y entre). 2. sur la meme machine mais dans un autre dossier, D:\cours niveau3\cles\ma-cle.jks, lui aussi hors du depot. 3. hors de la machine : sur mon telephone, copiee a la main. Les trois sont dans des endroits differents : un disque qui meurt ou un telephone perdu n'emporte qu'une copie.
+
+Le mot de passe : il est ecrit dans un carnet papier, range chez moi. Il n'est dans aucun fichier, ni a cote d'une copie de la cle, ni dans le depot : qui trouve une copie de la cle ne trouve pas le mot de passe avec.
